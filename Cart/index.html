@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Shopping Cart 🛒</h1>
+    </header>
+
+    <main class="cart">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Red shoes">
+
+            <div class="product-info">
+                <h2>Red Nike Shoes</h2>
+                <p class="unit-price">120</p>
+                <p>Price: $120</p>
+            </div>
+
+            <div class="actions">
+                <button class="minus">-</button>
+                <span class="quantity">1</span>
+                <button class="plus">+</button>
+
+                <button class="delete">
+                    <i class="fas fa-trash"></i>
+                </button>
+
+                <button class="like">
+                    <i class="fas fa-heart"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Watch">
+
+            <div class="product-info">
+                <h2>Classic Watch</h2>
+                <p class="unit-price">80</p>
+                <p>Price: $80</p>
+            </div>
+
+            <div class="actions">
+                <button class="minus">-</button>
+                <span class="quantity">1</span>
+                <button class="plus">+</button>
+
+                <button class="delete">
+                    <i class="fas fa-trash"></i>
+                </button>
+
+                <button class="like">
+                    <i class="fas fa-heart"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphones">
+
+            <div class="product-info">
+                <h2>Headphones</h2>
+                <p class="unit-price">60</p>
+                <p>Price: $60</p>
+            </div>
+
+            <div class="actions">
+                <button class="minus">-</button>
+                <span class="quantity">1</span>
+                <button class="plus">+</button>
+
+                <button class="delete">
+                    <i class="fas fa-trash"></i>
+                </button>
+
+                <button class="like">
+                    <i class="fas fa-heart"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="total-section">
+            <h2>Total: $<span id="total">260</span></h2>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
